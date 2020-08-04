@@ -8,3 +8,9 @@ Go to https://app.supervise.ly/import, choose `Supervisely` as import plugin. Dr
 ![2.png](https://i.loli.net/2020/08/04/lXUFnBsDjYkdwby.png)
 
 - When all is ready, click download button.
+
+![3.png](https://i.loli.net/2020/08/04/ELAtZCo5gYdhHUf.png)
+
+- When all is ready, start modifying the dataset!
+
+![4.png](https://i.loli.net/2020/08/04/3MAhgHbC5lazWpQ.png)
